@@ -35,7 +35,7 @@ This is my updated GitHub account, created by clearing the previous content from
 
 <p align="center">
   <img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=jamiebalfour04&show_icons=true&include_all_commits=true&count_private=true&theme=radical&hide_border=true&border_radius=12" alt="Jamie Balfour's GitHub statistics">
-  <img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=jamiebalfour04&layout=compact&langs_count=8&theme=radical&hide_border=true&border_radius=12" alt="Jamie Balfour's most-used languages">
+  <img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=jamiebalfour04&layout=compact&langs_count=12&theme=radical&hide_border=true&border_radius=12" alt="Jamie Balfour's most-used languages">
 </p>
 
 <p align="center">
