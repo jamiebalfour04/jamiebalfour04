@@ -11,7 +11,7 @@
 
 - 👋 Hi, I’m @jamiebalfour04
 - 👀 I’m interested in computer hardware, programming, computer language design, user experience and web design/development. 
-- 🌱 I’m currently learning the Go programming language
+- 🌱 I’m currently learning the Rust programming language
 - 🤓 I've built and written my programming language, YASS, which includes a parser, compiler, runtime, and transpilers, collectively known as the ZPE Programming Environment.
 - 💞️ I'm primarily working on my projects, such as ZPE/YASS and DASH, as well as my own WISP project.
 - 😍 Most of my work involves web design and development, computer language parsing and compiler design.
